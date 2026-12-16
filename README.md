@@ -1,6 +1,37 @@
-<p align="center"><a href="https://shubhamjoshi.dev">shubhamjoshi.dev</a> &nbsp;·&nbsp; <a href="https://shubhamjoshi.dev/assets/resumes/Shubham_Joshi_Resume.pdf">Résumé</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/shubham-joshi1/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://huggingface.co/shubhamjoshipro">Hugging Face</a> &nbsp;·&nbsp; <a href="mailto:shubhamjoshipro.mail@gmail.com">Email</a></p>
+# Hi, I'm Shubham
 
-<p align="center">Open to roles in <a href="https://github.com/shubhamjoshipromail-svg/AgentDock">applied AI</a>, <a href="https://core-production-332c.up.railway.app">forward-deployed engineering</a>, <a href="https://github.com/shubhamjoshipromail-svg/opspilot-ai">GTM engineering</a> and <a href="https://shubhamjoshi.dev/work/">data</a>. Each link is the project to start with.</p>
+I'm an applied AI engineer in San Francisco. I build AI tools for real work: agents that ask before they act, software that learns how an expert decides, and tests that show where a model fails.
+
+I finished an MS in Business Analytics and AI at Johns Hopkins in 2026, and ran my own web and marketing studio in Japan before that. So I can sit with the people doing the job, work out what's worth fixing, and build the first version myself.
+
+**Looking for:** applied AI, forward-deployed, GTM engineering or data roles. I can start now and I'm happy to relocate.
+
+**[Résumé](https://shubhamjoshi.dev/assets/resumes/Shubham_Joshi_Resume.pdf)** &nbsp;·&nbsp; **[Email](mailto:shubhamjoshipro.mail@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/shubham-joshi1/)** &nbsp;·&nbsp; **[Website](https://shubhamjoshi.dev)** &nbsp;·&nbsp; **[Hugging Face](https://huggingface.co/shubhamjoshipro)**
+
+## Best work
+
+| Project | What it does, and what came of it |
+|---|---|
+| **[Taset Neo](https://github.com/taset-neo/taset)** | Gives you and your AI agents a private, searchable memory of your workday. Open-source Mac app.<br/>**Result:** in a simulated work week, Claude Code got 14 of 14 questions right with it and 2 of 14 without. |
+| **[AgentDock](https://github.com/shubhamjoshipromail-svg/AgentDock)** | Lets AI agents work in real accounts with set permissions and budgets.<br/>**Result:** every outgoing email waits for a person, and a run picks up where it left off after a crash. |
+| **[Tacet](https://core-production-332c.up.railway.app)** | Asks an expert why, then turns the answer into a rule AI agents can follow.<br/>**Result:** on a sample ledger, one answer took it from 96% to 100% correct. |
+| **[Software World Model](https://github.com/shubhamjoshipromail-svg/software-world-model)** | Tests AI agents by what they changed in the database, not what they said they did.<br/>**Result:** 635 test runs; in 86 the agent said "done" when it wasn't. |
+| **[OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai)** | Sorts support tickets into seven queues and passes unclear ones to a person.<br/>**Result:** 74.0% accurate on 3,563 unseen tickets; always guessing the biggest queue gets 59.5%. |
+| **[Medicare analysis](https://shubhamjoshi.dev/work/#achp)** | Compared county markets for ACHP, an alliance of nonprofit health plans.<br/>**Result:** caught enrollment being counted 12 times over before anyone built on it. |
+| **[Orca call study](https://shubhamjoshi.dev/orca/)** | Independent research on how one killer whale call changes from start to finish.<br/>**Result:** the same change showed up in 240 of 253 calls I held back for testing. |
+
+### Start here for your role
+
+| Hiring for | Look at |
+|---|---|
+| **Applied AI** | [AgentDock](https://github.com/shubhamjoshipromail-svg/AgentDock) for building agents, [Software World Model](https://github.com/shubhamjoshipromail-svg/software-world-model) for testing them |
+| **Forward-deployed** | [Tacet](https://core-production-332c.up.railway.app), built around how one expert works, and [Taset Neo](https://github.com/taset-neo/taset), a product people can install |
+| **GTM engineering** | [OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai) for ticket routing, [The Negotiator](https://github.com/shubhamjoshipromail-svg/hacknation_bluejays) for a voice agent that phones businesses for quotes |
+| **Data and analytics** | [Medicare analysis](https://shubhamjoshi.dev/work/#achp), [OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai) and the [orca call study](https://shubhamjoshi.dev/orca/) |
+
+## The illustrated version
+
+The same projects as pictures, joined by one line. The charts are drawn from each project's real data. **Select any picture to open that project.**
 
 <!-- LINE -->
 <p>
@@ -10,26 +41,28 @@
 <a href="https://core-production-332c.up.railway.app"><picture><source media="(max-width: 700px)" srcset="assets/line/tacet-phone.svg"><img src="assets/line/tacet.svg" width="100%" align="top" alt="Tacet watches an expert work, asks why when they surprise it, and turns the answer into a rule AI agents can follow. The expert pulls out a bill that came in twice; then Tacet catches the next one. On a sample ledger, one answer took it from 96% to 100% correct."></picture></a>
 <a href="https://github.com/shubhamjoshipromail-svg/software-world-model"><picture><source media="(max-width: 700px)" srcset="assets/line/swm-phone.svg"><img src="assets/line/swm.svg" width="100%" align="top" alt="Software World Model: a benchmark that checks what an AI agent really changed. An agent was asked to change one reference on an invoice; it also undid a $3,400 payment. Of 635 test runs, 332 did the job cleanly, 30 did it but changed something else, 86 said done when it wasn't, and 187 failed without claiming to finish."></picture></a>
 <a href="https://shubhamjoshi.dev/orca/"><picture><source media="(max-width: 700px)" srcset="assets/line/orca-phone.svg"><img src="assets/line/orca.svg" width="100%" align="top" alt="Inside an orca call: independent research on public recordings. Does the upper tone of the call fade before the lower one? In 240 of 253 calls from two later sites, the upper tone faded more, one bubble per call. Probably how the call is built, not a hidden language."></picture></a>
-<a href="https://shubhamjoshi.dev/work/"><picture><source media="(max-width: 700px)" srcset="assets/line/achp-phone.svg"><img src="assets/line/achp.svg" width="100%" align="top" alt="Medicare analysis for an alliance of nonprofit health plans. The first pass counted enrollment 12 times over, and I traced it before we built on it. The client's plans held the cost lead in 493 of 875 county markets."></picture></a>
+<a href="https://shubhamjoshi.dev/work/#achp"><picture><source media="(max-width: 700px)" srcset="assets/line/achp-phone.svg"><img src="assets/line/achp.svg" width="100%" align="top" alt="Medicare analysis for an alliance of nonprofit health plans. The first pass counted enrollment 12 times over, and I traced it before we built on it. The client's plans held the cost lead in 493 of 875 county markets."></picture></a>
 <a href="https://github.com/shubhamjoshipromail-svg/opspilot-ai"><picture><source media="(max-width: 700px)" srcset="assets/line/opspilot-phone.svg"><img src="assets/line/opspilot.svg" width="100%" align="top" alt="OpsPilot sorts support tickets into seven queues and passes unclear ones to a person. 3,563 tickets, one dot each: 1,896 sure and right, 336 sure but wrong, 1,331 unsure, so a person decides."></picture></a>
-<a href="https://github.com/shubhamjoshipromail-svg/callswap"><picture><source media="(max-width: 700px)" srcset="assets/line/callswap-phone.svg"><img src="assets/line/callswap.svg" width="100%" align="top" alt="CallSwap tests whether a small, cheap model could take over some of your AI calls before you switch. 3 of 12 tests passed: spam texts 2 of 3, assistant 1 of 3, banking 0 of 3, voice 0 of 3."></picture></a>
-<a href="https://github.com/shubhamjoshipromail-svg/localddi"><picture><source media="(max-width: 700px)" srcset="assets/line/localddi-phone.svg"><img src="assets/line/localddi.svg" width="100%" align="top" alt="localddi checks whether two drugs are known to interact, on your own machine. 793 high-priority drug pairs, one capsule each: 721 found, 72 missed. For research, not clinical use."></picture></a>
-<a href="https://vibe-curator-production.up.railway.app"><picture><source media="(max-width: 700px)" srcset="assets/line/vibe-phone.svg"><img src="assets/line/vibe.svg" width="100%" align="top" alt="Vibe Curator: describe a scene, and an AI agent writes it as a live program you can open and change. Four real results: a sleeping cat, hot air balloons, a windmill and a space station."></picture></a>
-<a href="https://github.com/shubhamjoshipromail-svg/mythloom"><picture><source media="(max-width: 700px)" srcset="assets/line/mythloom-phone.svg"><img src="assets/line/mythloom.svg" width="100%" align="top" alt="Mythloom: type one line and play the world Claude makes from it. Two real worlds are shown, each with its map and monsters."></picture></a>
 <a href="mailto:shubhamjoshipro.mail@gmail.com?subject=Hello"><picture><source media="(max-width: 700px)" srcset="assets/line/end-phone.svg"><img src="assets/line/end.svg" width="100%" align="top" alt="I'm looking for my next role: applied AI, forward-deployed, GTM engineering or data. San Francisco, and happy to relocate. Email me."></picture></a>
 </p>
 <!-- /LINE -->
 
-## If you're hiring
+<details><summary><b>Four more pictures</b>: CallSwap, localddi, Vibe Curator and Mythloom</summary><br/>
 
-| For this kind of role | Start with |
-|---|---|
-| **AI or applied AI engineer** | [AgentDock](https://github.com/shubhamjoshipromail-svg/AgentDock) for agents on real accounts, [Software World Model](https://github.com/shubhamjoshipromail-svg/software-world-model) for testing them |
-| **Forward-deployed engineer** | [Tacet](https://core-production-332c.up.railway.app), built around how one expert really works, and [Taset Neo](https://github.com/taset-neo/taset), an open-source Mac app |
-| **GTM engineer** | [OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai) for ticket routing, [The Negotiator](https://github.com/shubhamjoshipromail-svg/hacknation_bluejays) for a voice agent that calls businesses |
-| **Data or business analyst, data scientist** | The [Medicare analysis](https://shubhamjoshi.dev/work/) for ACHP, the [orca research](https://shubhamjoshi.dev/orca/) and a [campaign response model](https://github.com/shubhamjoshipromail-svg/bank-marketing-ml) |
+<!-- MORE -->
+<p>
+<a href="https://github.com/shubhamjoshipromail-svg/callswap"><picture><source media="(max-width: 700px)" srcset="assets/line/callswap-phone.svg"><img src="assets/line/callswap.svg" width="100%" align="top" alt="CallSwap tests whether a small, cheap model could take over some of your AI calls before you switch. 3 of 12 tests passed: spam texts 2 of 3, assistant 1 of 3, banking 0 of 3, voice 0 of 3."></picture></a>
+<a href="https://github.com/shubhamjoshipromail-svg/localddi"><picture><source media="(max-width: 700px)" srcset="assets/line/localddi-phone.svg"><img src="assets/line/localddi.svg" width="100%" align="top" alt="localddi checks whether two drugs are known to interact, on your own machine. 793 high-priority drug pairs, one capsule each: 721 found, 72 missed. For research, not clinical use."></picture></a>
+<a href="https://github.com/shubhamjoshipromail-svg/vibe-curator"><picture><source media="(max-width: 700px)" srcset="assets/line/vibe-phone.svg"><img src="assets/line/vibe.svg" width="100%" align="top" alt="Vibe Curator: describe a scene, and an AI agent writes it as a live program you can open and change. Four real results: a sleeping cat, hot air balloons, a windmill and a space station."></picture></a>
+<a href="https://github.com/shubhamjoshipromail-svg/mythloom"><picture><source media="(max-width: 700px)" srcset="assets/line/mythloom-phone.svg"><img src="assets/line/mythloom.svg" width="100%" align="top" alt="Mythloom: type one line and play the world Claude makes from it. Two real worlds are shown, each with its map and monsters."></picture></a>
+</p>
+<!-- /MORE -->
 
-## Projects
+</details>
+
+## More detail
+
+<details><summary><b>Every main project</b>, with demos, write-ups and source</summary><br/>
 
 ### Products
 
@@ -56,7 +89,7 @@
 **[Inside an orca call](https://shubhamjoshi.dev/orca/)** asks what changes within one call of the Southern Resident orcas. I chose the measurement at one hydrophone and wrote down the plan before testing two more. The upper tone lost ground in 240 of 253 held-back calls; in a different call used as a comparison, it did in 50 of 108. My strictest test needed every recording date to pass, and one date with a single call didn't. The simplest reading is that this is how the call is built. Amateur research, still in progress.<br/>
 <a href="https://shubhamjoshi.dev/orca/">Hear the call and see the method</a>
 
-**[Medicare analysis for ACHP](https://shubhamjoshi.dev/work/)** joined four federal sources into 138,263 rows for an alliance of nonprofit health plans. I caught a 12-fold enrollment overcount before any modelling. The client's plans held the stronger cost position in 493 of 875 counties.
+**[Medicare analysis for ACHP](https://shubhamjoshi.dev/work/#achp)** joined four federal sources into 138,263 rows for an alliance of nonprofit health plans. I caught a 12-fold enrollment overcount before any modelling. The client's plans held the stronger cost position in 493 of 875 counties.
 
 **[OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai)** routes support tickets with a fine-tuned ModernBERT. Accuracy stalled at 52.3% on ten overlapping labels, and redrawing them as seven real queues took it to 74.0% on the locked test set. Part of that gain is simply an easier problem.<br/>
 <a href="https://huggingface.co/shubhamjoshipro/opspilot-routing-modernbert-base-clean-v1">Model</a> · <a href="https://github.com/shubhamjoshipromail-svg/opspilot-ai">Source</a>
@@ -67,6 +100,8 @@
 **[localddi](https://github.com/shubhamjoshipromail-svg/localddi)** replaces the US drug interaction API that shut down in January 2024, serving the same JSON from your own machine. Not for clinical use.<br/>
 <a href="https://github.com/shubhamjoshipromail-svg/localddi/blob/main/docs/evaluation.md">Evaluation</a> · <a href="https://github.com/shubhamjoshipromail-svg/localddi#try-it-in-one-minute">Try it</a>
 
+</details>
+
 <details><summary><b>More builds</b>: hackathons, experiments and coursework</summary><br/>
 
 | Project | What it is |
@@ -74,9 +109,10 @@
 | [RxCheck](https://pharmacy-production-f226.up.railway.app) · [source](https://github.com/shubhamjoshipromail-svg/rxcheck) | Pharmacist-facing interaction review over 152,416 records; the prototype localddi came from |
 | [The Negotiator](https://github.com/shubhamjoshipromail-svg/hacknation_bluejays) | Voice agent that phones auto-glass shops and can only cite offers it has verified. Team build, 24 hours |
 | [FridgeChef](https://fride-project-production.up.railway.app) | Fridge and receipt photos into inventory and streamed recipes |
-| Nimbus | Burnout companion with nine grounded tools, built in 14 hours |
+| [Nimbus](https://github.com/shubhamjoshipromail-svg/nimbus) | Burnout companion with nine grounded tools, built in 14 hours |
 | [jev-market-radar](https://github.com/shubhamjoshipromail-svg/jev-market-radar) | Breaking news checked against prediction-market resolution rules |
-| [bank-marketing-ml](https://github.com/shubhamjoshipromail-svg/bank-marketing-ml) | Term-deposit propensity model, 7th of 59, ROC-AUC 0.8285 |
+| [bank-marketing-ml](https://github.com/shubhamjoshipromail-svg/bank-marketing-ml) | Which bank customers to call first: 7th of 59 in a graduate machine-learning competition |
+| [The Senate of You](https://github.com/shubhamjoshipromail-svg/drexathon) | Argue a decision out loud with AI ministers; plain code counts the votes. Built for the Nace.AI Drexathon |
 | [property-automl-hackathon](https://github.com/shubhamjoshipromail-svg/property-automl-hackathon) | Property-price regression, 19th place |
 | [dating-agent-rl](https://github.com/shubhamjoshipromail-svg/dating-agent-rl) | Tabular Q-learning and SARSA with an LLM as the classifier |
 | [Team Tools](https://github.com/shubhamjoshipromail-svg/team-tools) | Small tools for repetitive coordination work |
@@ -118,4 +154,4 @@ Orca recordings: DCLDE killer whale dataset (Palmer et al., 2025), recorded by S
 
 ## Off the keyboard
 
-I finished an MS in Business Analytics and AI at Johns Hopkins in 2026, where I co-founded BAAIO, the applied AI student organization, and grew it past 100 members. Before that I ran a small web and marketing studio in Japan, taught adult professionals, and once tested fifty ice cream recipes in a bedroom freezer. I speak English, 日本語, नेपाली and हिन्दी.
+At Johns Hopkins I co-founded BAAIO, the applied AI student organization, and grew it past 100 members. In Japan I also taught adult professionals, and once tested fifty ice cream recipes in a bedroom freezer. I speak English, 日本語, नेपाली and हिन्दी.

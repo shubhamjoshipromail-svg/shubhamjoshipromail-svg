@@ -497,13 +497,13 @@ def _wrap(s, w, size, f="m"):
 
 
 def end(m):
-    p = P(m); bg = RED; H = p.pick(600, 700); y = p.pick(430, 560); r = p.pick(60, 36); bx = p.pick(64, 40); bw, bh = p.pick((330, 108), (280, 92))
-    d = f"M{p.R} 0V{y-r}A{r} {r} 0 0 1 {p.R-r} {y}H{bx+bw-20}"
-    css = "@keyframes nudge{0%,70%,100%{transform:none}80%{transform:translateX(-10px)}}.n{animation:nudge 4s ease-in-out infinite}"
+    p = P(m); bg = RED; H = p.pick(600, 700); y = p.pick(430, 560); r = p.pick(60, 36); bw, bh = p.pick((330, 108), (280, 92)); bx = p.W - p.pick(64, 40) - bw
+    d = f"M{p.L} 0V{y-r}A{r} {r} 0 0 0 {p.L+r} {y}H{bx+20}"; x = p.pick(176, 94)
+    css = "@keyframes nudge{0%,70%,100%{transform:none}80%{transform:translateX(10px)}}.n{animation:nudge 4s ease-in-out infinite}"
     b = ribbon(d, p.rw, bg, (WHITE, GOLD, WHITE)) + beads(d, p.pick(11, 6), p.pick(210, 150), 2.4, NIGHT)
     b += f'<g class="n">{rect(bx, y-bh/2, bw, bh, WHITE, n(bh/2))}{text("Email me", bx+bw/2, y+p.pick(18,15), p.pick(52,43), RED, "b", "middle")}</g>'
-    if m: b += lines(["I'm looking for", "my next role"], 38, 108, 60, 66, WHITE, "b") + lines(["Applied AI, forward-deployed,", "GTM engineering or data.", "San Francisco, and happy", "to relocate."], 40, 250, 34, 45, WHITE)
-    else: b += text("I'm looking for my next role", 60, 138, 64, WHITE, "b") + lines(["Applied AI, forward-deployed, GTM engineering or data.", "Based in San Francisco, and happy to relocate."], 64, 204, 36, 48, WHITE)
+    if m: b += lines(["I'm looking for", "my next role"], x, 108, 58, 64, WHITE, "b") + lines(["Applied AI, forward-deployed,", "GTM engineering or data.", "San Francisco, and happy", "to relocate."], x + 2, 250, 33, 44, WHITE)
+    else: b += text("I'm looking for my next role", x - 4, 138, 64, WHITE, "b") + lines(["Applied AI, forward-deployed, GTM engineering or data.", "Based in San Francisco, and happy to relocate."], x, 204, 36, 48, WHITE)
     return svg(p.W, H, bg, b, css, "Email Shubham")
 
 
