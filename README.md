@@ -1,26 +1,27 @@
 # Hi, I'm Shubham
 
-I'm an applied AI engineer in San Francisco. I build AI tools for real work: agents that ask before they act, software that learns how an expert decides, and tests that show where a model fails.
+I'm an applied AI engineer in San Francisco. I build AI agents, the software that controls what they can do, and the tests that catch their mistakes.
 
-I finished an MS in Business Analytics and AI at Johns Hopkins in 2026, and ran my own web and marketing studio in Japan before that. So I can sit with the people doing the job, work out what's worth fixing, and build the first version myself.
+I finished an MS in Business Analytics and AI at Johns Hopkins in 2026. Before that I ran my own web and marketing studio in Japan.
 
-**Looking for:** applied AI, forward-deployed, GTM engineering or data roles. I can start now and I'm happy to relocate.
+Python · TypeScript · SQL · PyTorch · Postgres · MCP
+
+**Available now** for applied AI and forward-deployed engineering roles, and open to GTM engineering and data. Happy to relocate.
 
 **[Résumé](https://shubhamjoshi.dev/assets/resumes/Shubham_Joshi_Resume.pdf)** &nbsp;·&nbsp; **[Email](mailto:shubhamjoshipro.mail@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/shubham-joshi1/)** &nbsp;·&nbsp; **[Website](https://shubhamjoshi.dev)** &nbsp;·&nbsp; **[Hugging Face](https://huggingface.co/shubhamjoshipro)**
 
-## Best work
+## Selected work
 
-| Project | What it does, and what came of it |
+| Project | What I built |
 |---|---|
-| **[Taset Neo](https://github.com/taset-neo/taset)** | Gives you and your AI agents a private, searchable memory of your workday. Open-source Mac app.<br/>**Result:** in a simulated work week, Claude Code got 14 of 14 questions right with it and 2 of 14 without. |
-| **[AgentDock](https://github.com/shubhamjoshipromail-svg/AgentDock)** | Lets AI agents work in real accounts with set permissions and budgets.<br/>**Result:** every outgoing email waits for a person, and a run picks up where it left off after a crash. |
-| **[Tacet](https://core-production-332c.up.railway.app)** | Asks an expert why, then turns the answer into a rule AI agents can follow.<br/>**Result:** on a sample ledger, one answer took it from 96% to 100% correct. |
-| **[Software World Model](https://github.com/shubhamjoshipromail-svg/software-world-model)** | Tests AI agents by what they changed in the database, not what they said they did.<br/>**Result:** 635 test runs; in 86 the agent said "done" when it wasn't. |
-| **[OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai)** | Sorts support tickets into seven queues and passes unclear ones to a person.<br/>**Result:** 74.0% accurate on 3,563 unseen tickets; always guessing the biggest queue gets 59.5%. |
-| **[Medicare analysis](https://shubhamjoshi.dev/work/#achp)** | Compared county markets for ACHP, an alliance of nonprofit health plans.<br/>**Result:** caught enrollment being counted 12 times over before anyone built on it. |
-| **[Orca call study](https://shubhamjoshi.dev/orca/)** | Independent research on how one killer whale call changes from start to finish.<br/>**Result:** the same change showed up in 240 of 253 calls I held back for testing. |
+| **[Software World Model](https://github.com/shubhamjoshipromail-svg/software-world-model)** | A benchmark that checks what an AI agent really changed, by comparing the whole database before and after. In one test the agent was asked to change an invoice reference. It did, and also undid the customer's payment. In 86 of 635 runs, the agent said it was done when it wasn't. |
+| **[Taset Neo](https://github.com/taset-neo/taset)** | An open-source Mac app that gives you, Claude Code and other agents a private, searchable memory of your workday. In [a simulated work week](https://github.com/taset-neo/taset/blob/main/checks/time_saved.py), Claude Code got 14 of 14 questions right with it and 2 of 14 without. |
+| **[AgentDock](https://github.com/shubhamjoshipromail-svg/AgentDock)** | A working prototype that runs agents on a real Gmail account with permissions, spending limits and recovery after a crash. No email goes out until a person approves it. |
+| **[Medicare analysis](https://shubhamjoshi.dev/work/#achp)** | Client work for ACHP, an alliance of nonprofit health plans. Its plans were ahead on cost in 493 of 875 county markets. I caught enrollment being counted 12 times over before we modelled anything. |
 
-### Start here for your role
+**Also:** [Tacet](https://core-production-332c.up.railway.app) learns decision rules by asking experts why. [OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai) routes support tickets and hands the unclear ones to a person. My [orca call study](https://shubhamjoshi.dev/orca/) tests how one killer whale call changes from start to finish.
+
+<details><summary><b>Find projects by role</b></summary><br/>
 
 | Hiring for | Look at |
 |---|---|
@@ -29,20 +30,22 @@ I finished an MS in Business Analytics and AI at Johns Hopkins in 2026, and ran 
 | **GTM engineering** | [OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai) for ticket routing, [The Negotiator](https://github.com/shubhamjoshipromail-svg/hacknation_bluejays) for a voice agent that phones businesses for quotes |
 | **Data and analytics** | [Medicare analysis](https://shubhamjoshi.dev/work/#achp), [OpsPilot](https://github.com/shubhamjoshipromail-svg/opspilot-ai) and the [orca call study](https://shubhamjoshi.dev/orca/) |
 
+</details>
+
 ## The illustrated version
 
-The same projects as pictures, joined by one line. The charts are drawn from each project's real data. **Select any picture to open that project.**
+Select any picture to open that project.
 
 <!-- LINE -->
 <p>
 <a href="https://shubhamjoshi.dev"><picture><source media="(max-width: 700px)" srcset="assets/line/hero-phone.svg"><img src="assets/line/hero.svg" width="100%" align="top" alt="Shubham Joshi, applied AI engineer, in lettering made of five-line ribbon. I build AI tools people can check, then test them until I know where they break. The last letter becomes a line that runs through every project below."></picture></a>
-<a href="https://github.com/taset-neo/taset"><picture><source media="(max-width: 700px)" srcset="assets/line/taset-phone.svg"><img src="assets/line/taset.svg" width="100%" align="top" alt="Taset Neo: a private, searchable memory of your workday, for you and your AI agents. A magnifying glass finds the 2 pm call in a row of app windows. On a simulated work week, Claude Code got 14 of 14 questions right with Taset and 2 of 14 without."></picture></a>
-<a href="https://github.com/shubhamjoshipromail-svg/AgentDock"><picture><source media="(max-width: 700px)" srcset="assets/line/agentdock-phone.svg"><img src="assets/line/agentdock.svg" width="100%" align="top" alt="AgentDock lets AI agents work in real accounts with set permissions. Emails move through read and draft, then wait at send until a person says yes."></picture></a>
-<a href="https://core-production-332c.up.railway.app"><picture><source media="(max-width: 700px)" srcset="assets/line/tacet-phone.svg"><img src="assets/line/tacet.svg" width="100%" align="top" alt="Tacet watches an expert work, asks why when they surprise it, and turns the answer into a rule AI agents can follow. The expert pulls out a bill that came in twice; then Tacet catches the next one. On a sample ledger, one answer took it from 96% to 100% correct."></picture></a>
 <a href="https://github.com/shubhamjoshipromail-svg/software-world-model"><picture><source media="(max-width: 700px)" srcset="assets/line/swm-phone.svg"><img src="assets/line/swm.svg" width="100%" align="top" alt="Software World Model: a benchmark that checks what an AI agent really changed. An agent was asked to change one reference on an invoice; it also undid a $3,400 payment. Of 635 test runs, 332 did the job cleanly, 30 did it but changed something else, 86 said done when it wasn't, and 187 failed without claiming to finish."></picture></a>
-<a href="https://shubhamjoshi.dev/orca/"><picture><source media="(max-width: 700px)" srcset="assets/line/orca-phone.svg"><img src="assets/line/orca.svg" width="100%" align="top" alt="Inside an orca call: independent research on public recordings. Does the upper tone of the call fade before the lower one? In 240 of 253 calls from two later sites, the upper tone faded more, one bubble per call. Probably how the call is built, not a hidden language."></picture></a>
-<a href="https://shubhamjoshi.dev/work/#achp"><picture><source media="(max-width: 700px)" srcset="assets/line/achp-phone.svg"><img src="assets/line/achp.svg" width="100%" align="top" alt="Medicare analysis for an alliance of nonprofit health plans. The first pass counted enrollment 12 times over, and I traced it before we built on it. The client's plans held the cost lead in 493 of 875 county markets."></picture></a>
-<a href="https://github.com/shubhamjoshipromail-svg/opspilot-ai"><picture><source media="(max-width: 700px)" srcset="assets/line/opspilot-phone.svg"><img src="assets/line/opspilot.svg" width="100%" align="top" alt="OpsPilot sorts support tickets into seven queues and passes unclear ones to a person. 3,563 tickets, one dot each: 1,896 sure and right, 336 sure but wrong, 1,331 unsure, so a person decides."></picture></a>
+<a href="https://github.com/taset-neo/taset"><picture><source media="(max-width: 700px)" srcset="assets/line/taset-phone.svg"><img src="assets/line/taset.svg" width="100%" align="top" alt="Taset Neo: a private, searchable memory of your workday, for you and your AI agents. Asked what did I promise Acme, it finds Tuesday's 2:02 pm Zoom call and answers: revised pricing by Friday. On a simulated work week, Claude Code got 14 of 14 questions right with Taset and 2 of 14 without."></picture></a>
+<a href="https://github.com/shubhamjoshipromail-svg/AgentDock"><picture><source media="(max-width: 700px)" srcset="assets/line/agentdock-phone.svg"><img src="assets/line/agentdock.svg" width="100%" align="top" alt="AgentDock lets AI agents work in real accounts with set permissions. Emails move through read and draft, then wait at send until a person says yes."></picture></a>
+<a href="https://core-production-332c.up.railway.app"><picture><source media="(max-width: 700px)" srcset="assets/line/tacet-phone.svg"><img src="assets/line/tacet.svg" width="100%" align="top" alt="Tacet: when an expert does something it didn't expect, it asks why. The expert pulls out a bill that came in twice. The answer becomes a rule, hold double bills, tested on past cases, and Tacet catches the next one. On a sample ledger, one answer took it from 96% to 100% correct."></picture></a>
+<a href="https://shubhamjoshi.dev/orca/"><picture><source media="(max-width: 700px)" srcset="assets/line/orca-phone.svg"><img src="assets/line/orca.svg" width="100%" align="top" alt="Inside an orca call: independent research on public recordings. Does the upper tone of the call fade before the lower one? In 240 of 253 calls from two later sites the upper tone faded more, one bubble per call. In a different call used as a comparison, 50 of 108 did."></picture></a>
+<a href="https://shubhamjoshi.dev/work/#achp"><picture><source media="(max-width: 700px)" srcset="assets/line/achp-phone.svg"><img src="assets/line/achp.svg" width="100%" align="top" alt="Medicare analysis for an alliance of nonprofit health plans. The client's plans held the cost lead in 493 of 875 county markets, one dot each. First I had to catch an error: our data counted each enrollment 12 times."></picture></a>
+<a href="https://github.com/shubhamjoshipromail-svg/opspilot-ai"><picture><source media="(max-width: 700px)" srcset="assets/line/opspilot-phone.svg"><img src="assets/line/opspilot.svg" width="100%" align="top" alt="OpsPilot sorts support tickets into seven queues and passes unclear ones to a person. 3,563 tickets, one dot each: 1,893 routed right, 334 routed wrong, 1,336 sent to a person."></picture></a>
 <a href="mailto:shubhamjoshipro.mail@gmail.com?subject=Hello"><picture><source media="(max-width: 700px)" srcset="assets/line/end-phone.svg"><img src="assets/line/end.svg" width="100%" align="top" alt="I'm looking for my next role: applied AI, forward-deployed, GTM engineering or data. San Francisco, and happy to relocate. Email me."></picture></a>
 </p>
 <!-- /LINE -->
@@ -62,7 +65,7 @@ The same projects as pictures, joined by one line. The charts are drawn from eac
 
 ## More detail
 
-<details><summary><b>Every main project</b>, with demos, write-ups and source</summary><br/>
+<details><summary><b>Demos, source and write-ups</b> for every main project</summary><br/>
 
 ### Products
 
@@ -119,24 +122,24 @@ The same projects as pictures, joined by one line. The charts are drawn from eac
 
 </details>
 
-<details><summary><b>How Tacet works</b></summary><br/>
+<details><summary><b>Technical notes</b>: how Tacet works, and how I work</summary><br/>
+
+**How Tacet works**
 
 The engine is plain Python with Bayesian thresholds, and language models only translate. It weighs what a question would teach it against the cost of interrupting, and speaks only at a natural pause. A rule doesn't compile unless it quotes the expert word for word and reproduces their past decisions. A vague answer once produced "Home Depot → Equipment" for every purchase; replaying the rule against history caught it.
 
 Sealed tests commit their predictions with a SHA-256 hash before any human labels the cases. In a live hackathon run, a taught threshold of 3,600 moved to 4,069 after two counterexamples, and the sealed test went from 9 of 11 to 11 of 11.
 
-It began at HackNation × ElevenLabs on October 3, 2026 and became a multi-tenant product in nine days: 234 commits and 481 tests.
+It began at HackNation × ElevenLabs on October 3, 2026.
 
-</details>
-
-<details><summary><b>How I work, and what I use</b></summary><br/>
+**How I work**
 
 - Rules that matter live in plain code: Tacet's thresholds, RxCheck's detection, AgentDock's permissions. Language models read, draft and explain.
 - I report the locked test set, including when the answer is no.
 - I check the data before trying a bigger model. OpsPilot's largest gain came from fixing its labels.
 - Anything that reaches another person, like sending an email, waits for approval.
 
-Python, SQL, FastAPI, PyTorch, Postgres, TypeScript, React, Next.js, MCP, WebGL, Docker, Railway.
+**Tools:** Python, SQL, FastAPI, PyTorch, Postgres, TypeScript, React, Next.js, MCP, WebGL, Docker, Railway.
 
 </details>
 

@@ -106,23 +106,23 @@ def taset(m):
     for x, k in zip(xs, kinds):
         b += f'<path d="M{x} {ry-p.rw/2}V{ry-p.rw/2-30}" stroke="{INK}" stroke-width="5"/>' + window(x, ry - p.rw/2 - 26, ww, wh, k, INK, WHITE, INK)
     hx, hy = xs[hi], ry - p.rw / 2 - 26 - wh / 2
-    for x, t in (zip(xs[::1], ["9 am", "", "noon", "2 pm", "", "5 pm"]) if not m else zip(xs, ["11 am", "2 pm", "4 pm"])):
+    for x, t in (zip(xs[::1], ["9 am", "", "", "Tue 2:02 pm, Zoom", "", "5 pm"]) if not m else zip(xs, ["11 am", "2:02 pm, Zoom", "4 pm"])):
         if t: b += text(t, x, ry + p.rw / 2 + p.pick(38, 36), p.pick(25, 26), INK, anchor="middle")
     r = p.pick(92, 92)
     b += f'<g class="lens"><path d="M{n(hx+r*.7)} {n(hy+r*.7)}l{r*.55:.0f} {r*.55:.0f}" stroke="{RED}" stroke-width="20" stroke-linecap="round"/>{ring(hx, hy, r, RED, 13)}</g>'
     q = lambda x, y, w, rows, f, c, s, l, tail: rect(x, y, w, len(rows) * l + s * .9, f, 16) + lines(rows, x + s * .7, y + s * 1.48, s, l, c)
     if m:
         b += text("Taset Neo", 38, 108, 82, INK, "b") + lines(["A private, searchable memory", "of your workday, for you and", "your AI agents"], 40, 166, 33, 42, INK)
-        b += q(40, 300, 380, ["Who signed off the launch?"], INK, WHITE, 28, 38, 0)
-        b += f'<g class="hit">{q(100, 376, 400, ["Found it: the 2 pm call"], WHITE, INK, 30, 40, 0)}</g>'
+        b += q(40, 300, 380, ["What did I promise Acme?"], INK, WHITE, 28, 38, 0)
+        b += f'<g class="hit">{q(100, 376, 400, ["Revised pricing by Friday"], WHITE, INK, 29, 40, 0)}</g>'
         ty = 868; b += text("Claude Code, simulated work week", 96, ty, 27, INK)
         for j, (lab, k) in enumerate([("with Taset", 14), ("without", 2)]):
             yy = ty + 62 + j * 92; b += text(f"{lab}: {k} of 14 right", 96, yy, 29, INK, "b")
             b += "".join(disc(106 + i * 33, yy + 32, 12, COBALT) if i < k else ring(106 + i * 33, yy + 32, 10, INK, 3) for i in range(14))
     else:
         b += text("Taset Neo", 58, 138, 112, INK, "b") + lines(["A private, searchable memory of your", "workday, for you and your AI agents"], 64, 200, 34, 44, INK)
-        b += q(64, 284, 408, ["Who signed off the launch?"], INK, WHITE, 29, 40, 0)
-        b += f'<g class="hit">{q(600, 284, 356, ["Found it: the 2 pm call"], WHITE, INK, 29, 40, 0)}</g>'
+        b += q(64, 284, 408, ["What did I promise Acme?"], INK, WHITE, 29, 40, 0)
+        b += f'<g class="hit">{q(600, 284, 384, ["Revised pricing by Friday"], WHITE, INK, 29, 40, 0)}</g>'
         b += lines(["Claude Code, tested on", "a simulated work week"], 164, 718, 26, 36, INK)
         for j, (lab, k) in enumerate([("with Taset", 14), ("without", 2)]):
             yy = 709 + j * 40; b += "".join(disc(484 + i * 26, yy, 10, COBALT) if i < k else ring(484 + i * 26, yy, 8.5, INK, 3) for i in range(14))
@@ -181,9 +181,10 @@ def tacet(m):
            f"@keyframes la{{0%,25%{{transform:none;opacity:1}}32%,44%{{transform:{up};opacity:1}}48%,100%{{transform:{up};opacity:0}}}}"
            f"@keyframes lb{{0%,75%{{transform:none;opacity:1}}82%,94%{{transform:{up};opacity:1}}98%,100%{{transform:{up};opacity:0}}}}"
            "@keyframes s1{0%,22%{opacity:0}25%,44%{opacity:1}48%,100%{opacity:0}}@keyframes s2{0%,72%{opacity:0}75%,94%{opacity:1}98%,100%{opacity:0}}"
+           f"@keyframes rl{{0%,46%{{transform:none;opacity:0}}50%,54%{{transform:none;opacity:1}}66%,70%{{transform:translateX({rx-ex}px);opacity:1}}73%,100%{{transform:translateX({rx-ex}px);opacity:0}}}}"
            "@keyframes blinkeye{0%,92%,100%{transform:none}96%{transform:translateY(4px)}}"
-           f".tb,.s2{{opacity:0}}.la{{transform:{up}}}"
-           + "".join(f".{k}{{animation:{k} {T}s cubic-bezier(.45,0,.25,1) -4.6s infinite}}" for k in ["ta", "tb", "la", "lb", "s1", "s2"]) + ".rb{animation:blinkeye 4s infinite}")
+           f".tb,.s2,.rl{{opacity:0}}.la{{transform:{up}}}"
+           + "".join(f".{k}{{animation:{k} {T}s cubic-bezier(.45,0,.25,1) -4.6s infinite}}" for k in ["ta", "tb", "la", "lb", "s1", "s2", "rl"]) + ".rb{animation:blinkeye 4s infinite}")
     e0, e1 = p.L + p.pick(30, 18), p.W - p.L - p.pick(30, 18); f = p.pick(70, 30) / (e1 - e0)
     b = (f'<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="{e0}" y1="0" x2="{e1}" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="{f:.3f}" stop-color="#fff"/><stop offset="{1-f:.3f}" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
          f'<mask id="c" maskUnits="userSpaceOnUse" x="0" y="0" width="{p.W}" height="{H}">{rect(e0, 0, e1-e0, H, "url(#g)")}</mask>')
@@ -200,13 +201,13 @@ def tacet(m):
         return f'<g class="{cls}">{rect(x, yy, tw, len(rows)*s*1.25+22, fc, 12)}{lines(rows, x+18, yy+s+10, s, s*1.25, tc, "b")}</g>'
     sy = hy - ps * 1.28 - p.pick(60, 78)
     if m:
-        b += say("s1", 224, sy, ["They bill", "us twice"], GOLD, NIGHT, 26) + say("s2", 430, sy, ["Billed twice.", "Holding it."], SKY, NIGHT, 26)
-        b += text("Tacet", 38, 120, 104, WHITE, "b") + lines(["Watches an expert work, asks", "why when they surprise it, and", "turns the answer into a rule", "AI agents can follow."], 40, 180, 32, 42, WHITE)
+        b += say("s1", 224, sy, ["Why? They", "bill twice"], GOLD, NIGHT, 26) + say("rl", 224, sy, ["Rule: hold", "double bills"], WHITE, NIGHT, 26) + say("s2", 430, sy, ["Billed twice.", "Holding it."], SKY, NIGHT, 26)
+        b += text("Tacet", 38, 120, 104, WHITE, "b") + lines(["When an expert does something", "it didn't expect, it asks why.", "The answer becomes a rule,", "tested on past cases."], 40, 180, 32, 42, WHITE)
         b += text("the expert", ex + 40, y + 58, 28, GOLD, anchor="middle") + text("then Tacet", rx + 50, y + 58, 28, SKY, anchor="middle")
         b += lines(["One answer took a sample ledger", "from 96% to 100% correct."], 92, 940, 31, 42, WHITE)
     else:
-        b += say("s1", ex + side, sy + 8, ["They bill us twice"], GOLD, NIGHT, 28) + say("s2", rx + side, sy + 8, ["Billed twice. Holding it."], SKY, NIGHT, 28)
-        b += text("Tacet", 60, 138, 116, WHITE, "b") + lines(["Watches an expert work, asks why when they surprise it,", "and turns the answer into a rule AI agents can follow."], 64, 198, 34, 44, WHITE)
+        b += say("s1", ex + side, sy + 8, ["Why? They bill twice"], GOLD, NIGHT, 28) + say("rl", ex + side, sy + 8, ["Rule: hold double bills"], WHITE, NIGHT, 28) + say("s2", rx + side, sy + 8, ["Billed twice. Holding it."], SKY, NIGHT, 28)
+        b += text("Tacet", 60, 138, 116, WHITE, "b") + lines(["When an expert does something it didn't expect, Tacet asks", "why. The answer becomes a rule, tested on past cases."], 64, 198, 34, 44, WHITE)
         b += text("first, the expert", ex + 60, y + 70, 31, GOLD, anchor="middle") + text("then Tacet", rx + 60, y + 70, 31, SKY, anchor="middle")
         b += text("On a sample ledger, one answer took it from 96% to 100% correct.", 164, 920, 31, WHITE)
     return svg(p.W, H, bg, b, css, "Tacet")
@@ -222,11 +223,11 @@ NAVY, DIM = "#122163", "#5468BC"
 
 def swm(m):
     p = P(m); bg = NAVY; ep = data("episodes"); H = p.pick(1200, 1740); T = 10
-    d = f"M{p.L} 0V{H}"; b = ribbon(d, p.rw, bg, (WHITE, GOLD, WHITE)) + beads(d, p.pick(11, 6), 200, 2.4, CORAL)
+    d = f"M{p.R} 0V{H}"; b = ribbon(d, p.rw, bg, (WHITE, GOLD, WHITE)) + beads(d, p.pick(11, 6), 200, 2.4, CORAL)
     css = (f"@keyframes a{{0%,14%{{opacity:0}}18%,94%{{opacity:1}}100%{{opacity:0}}}}@keyframes b{{0%,40%{{opacity:0}}44%,94%{{opacity:1}}100%{{opacity:0}}}}"
            f".a{{animation:a {T}s -5s infinite}}.b{{animation:b {T}s -5s infinite}}")
     # two tables: before and after one request
-    x0 = p.pick(170, 92); tw = p.pick(440, 464); rh = p.pick(50, 44); ty = p.pick(326, 430)
+    x0 = p.pick(64, 40); tw = p.pick(440, 464); rh = p.pick(50, 44); ty = p.pick(326, 430)
     rows = [("invoice", "2026/00126", "2026/00126", ""), ("reference", "PO-28703", "PO-99292", "a"), ("total", "$3,400", "$3,400", ""), ("payment", "paid", "undone", "b")]
     def table(x, y, after):
         g = text("after the agent said done" if after else "the invoice before", x, y - 16, 26, WHITE, "b") + rect(x, y, tw, rh * 4, WHITE, 10)
@@ -241,24 +242,24 @@ def swm(m):
             else: g += text(v0, x + tw - 22, yy + rh * .67, 28, NAVY, "b", "end")
         return g
     if m:
-        b += lines(["Software", "World Model"], 90, 96, 68, 70, WHITE, "b") + lines(["Checks what an AI agent really", "changed, by comparing the", "whole database before and after"], 92, 218, 31, 41, WHITE)
+        b += lines(["Software", "World Model"], 38, 96, 68, 70, WHITE, "b") + lines(["Checks what an AI agent really", "changed, by comparing the", "whole database before and after"], 40, 218, 31, 41, WHITE)
         b += table(x0, ty, 0) + table(x0, ty + 250, 1); ey = ty + 250 + rh * 4
         b += f'<g class="a">{disc(x0+10, ey+32, 10, GOLD)}{text("asked for", x0+30, ey+41, 27, GOLD, "b")}</g><g class="b">{disc(x0+200, ey+32, 10, CORAL)}{text("not asked for", x0+220, ey+41, 27, CORAL, "b")}</g>'
         cy = ey + 106
     else:
-        b += text("Software World Model", 162, 112, 76, WHITE, "b") + lines(["A benchmark that checks what an AI agent really changed,", "by comparing the whole database before and after."], 166, 174, 34, 44, WHITE)
-        x1 = 696; ay = ty + rh * 2
+        b += text("Software World Model", 58, 112, 76, WHITE, "b") + lines(["A benchmark that checks what an AI agent really changed,", "by comparing the whole database before and after."], 64, 174, 34, 44, WHITE)
+        x1 = 590; ay = ty + rh * 2
         b += table(x0, ty, 0) + table(x1, ty, 1) + f'<path d="M{x0+tw+16} {ay}H{x1-18}M{x1-34} {ay-14}L{x1-18} {ay}L{x1-34} {ay+14}" fill="none" stroke="{WHITE}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>'
         ey = ty + rh * 4
         b += f'<g class="a">{disc(x1+10, ey+34, 10, GOLD)}{text("asked for", x1+30, ey+43, 27, GOLD, "b")}</g><g class="b">{disc(x1+214, ey+34, 10, CORAL)}{text("not asked for", x1+234, ey+43, 27, CORAL, "b")}</g>'
         cy = ey + 130
-    b += text("All 635 test runs, and how many were clean" if not m else "635 test runs, and clean passes", x0, cy, p.pick(32, 28), WHITE, "b")
-    bx = p.pick(420, 92); bw = (p.pick(1010, 566) - bx) / 72; rowh = p.pick(38, 62); bh = p.pick(24, 26); yy = cy + p.pick(34, 50)
+    b += text("332 of 635 test runs did the job cleanly" if not m else "332 of 635 runs were clean", x0, cy, p.pick(32, 28), WHITE, "b")
+    bx = p.pick(314, 40); bw = (p.pick(904, 514) - bx) / 72; rowh = p.pick(38, 62); bh = p.pick(24, 26); yy = cy + p.pick(34, 50)
     tot = {k: sum(v.count(k) for v in ep.values()) for k in "SCIFX"}; assert sum(tot.values()) == 635
     P_ = {"S": "", "C": "", "F": "", "X": ""}
     for key, lab in SK:
         s = "".join(sorted(ep[key], key="SCIFX".index)).replace("I", "C")
-        b += text(lab, x0, yy + (bh - 5 if not m else -8), p.pick(26, 25), WHITE) + text(f"{s.count(chr(83))} of {len(s)}", p.pick(1140, 566), yy + (bh - 5 if not m else -8), p.pick(26, 25), WHITE, "b", "end")
+        b += text(lab, x0, yy + (bh - 5 if not m else -8), p.pick(26, 25), WHITE) + text(f"{s.count(chr(83))} of {len(s)}", p.pick(1034, 514), yy + (bh - 5 if not m else -8), p.pick(26, 25), WHITE, "b", "end")
         for i, v in enumerate(s):
             P_[v] += f"M{n(bx+(i+.5)*bw)} {n(yy+bh)}v-{n(bh)}"
         yy += rowh
@@ -322,12 +323,12 @@ def orca(m):
     print("orca hist height", tall * rp, "top", by - tall * rp, "base", base)
     if m:
         b += lines(["Inside an", "orca call"], 90, 108, 82, 80, WHITE, "b") + lines(["Does the upper tone fade first?", "Measured at one underwater", "microphone, tested at two more."], 92, 246, 31, 41, WHITE)
-        b += lines(["240 of 253", "calls agreed"], 92, base + 82, 46, 52, GOLD, "b")
+        b += lines(["240 of 253", "calls"], 92, base + 82, 46, 52, GOLD, "b")
         b += text("didn't", zx - 12, by + 70, 25, CORAL, anchor="end") + text("upper tone faded more", zx + 12, by + 70, 25, WHITE)
-        b += lines(["One bubble per call from the later sites.", "Probably just how the call is built."], 40, by + 118, 25, 34, FOAM)
+        b += lines(["One bubble per call. In a different call,", "used as a comparison, 50 of 108 did."], 40, by + 118, 25, 34, FOAM)
     else:
         b += text("Inside an orca call", 162, 128, 94, WHITE, "b") + lines(["Does the upper tone of this call fade before the lower one? I picked a", "measure at one underwater microphone, then tested it at two others."], 166, 188, 31, 41, WHITE)
-        b += lines(["240 of 253", "calls agreed"], 64, 800, 45, 50, GOLD, "b") + lines(["One bubble per call at the", "two later sites. Probably", "how the call is built, not", "a hidden language."], 66, 900, 26, 34, FOAM)
+        b += lines(["240 of 253", "calls"], 64, 800, 45, 50, GOLD, "b") + lines(["had the upper tone fade", "more. In a different call,", "used as a comparison,", "50 of 108 did."], 66, 900, 26, 34, FOAM)
         b += text("didn't", zx - 14, by + 78, 27, CORAL, anchor="end") + text("upper tone faded more", zx + 14, by + 78, 27, WHITE)
     return svg(p.W, H, bg, b, css, "Inside an orca call")
 
@@ -335,24 +336,25 @@ def orca(m):
 # ---------------------------------------------------------------- ACHP
 def achp(m):
     p = P(m); bg = PINK; H = p.pick(800, 1000); d = bend(p, p.R, p.L, H - p.pick(90, 70), H)
-    css = ("@keyframes dup{0%,8%{opacity:0}14%,62%{opacity:1}72%,100%{opacity:0}}@keyframes strike{0%,60%{opacity:0}66%,96%{opacity:1}100%{opacity:0}}"
-           + "".join(f".d{i}{{animation:dup 8s {-4+i*.11:.2f}s infinite}}" for i in range(12)))
+    css = ("@keyframes dup{0%,30%{opacity:1}52%,92%{opacity:0}100%{opacity:1}}"
+           + "".join(f".d{i}{{animation:dup 8s {(11-i)*.09-4:.2f}s infinite}}" for i in range(1, 12)))
     b = ribbon(d, p.rw, bg, (INK, RED, INK)) + beads(d, p.pick(11, 6), p.pick(210, 150), 2.6, COBALT)
-    s = p.pick(62, 62); g = p.pick(80, 78)
-    for i in range(12):
-        x, y = p.pick((104 + i * g, 420), (84 + i % 6 * g, 506 + i // 6 * 92))
-        out = person(x, y, s, bg, f'stroke="{INK}" stroke-width="4"')
-        b += person(x, y, s, RED) if i == 0 else out + f'<g class="d{i}">{person(x, y, s, INK)}</g>'
-    cw, cp = p.pick((97, 9.9), (63, 7.7)); cx, cy = p.pick((70, 562), (46, 712))
-    pts = [(cx + i % cw * cp, cy + i // cw * p.pick(9.9, 7.7)) for i in range(875)]
-    dr = p.pick(4, 3.1); b += dots(pts[:493], dr, COBALT) + dots(pts[493:], dr, WHITE)
+    # 875 county markets, one dot each
+    cw, cp = p.pick((59, 16.4), (40, 11.8)); cx, cy = p.pick((72, 268), (46, 342)); dr = p.pick(6.6, 4.7)
+    pts = [(cx + i % cw * cp, cy + i // cw * cp) for i in range(875)]
+    b += dots(pts[:493], dr, COBALT) + dots(pts[493:], dr, WHITE)
+    # one enrollment record and its eleven copies
+    w, g = p.pick((48, 80), (34, 41)); rx, ry = p.pick((92, 640), (59, 788))
+    for i in range(11, -1, -1):
+        x = rx + i * g
+        rec = sheet(x, ry, w, WHITE, RED, RED) if i == 0 else sheet(x, ry, w, INK, PINK, PINK)
+        b += rec if i == 0 else rect(x - w/2, ry - w*.65, w, w * 1.3, "none", 3, f'stroke="{INK}" stroke-width="3"') + f'<g class="d{i}">{rec}</g>'
     if m:
-        b += lines(["Medicare", "analysis"], 38, 106, 82, 80, INK, "b") + lines(["Client work for a group of", "nonprofit health plans. Our first", "count had every member 12", "times. I found out why."], 40, 244, 31, 41, INK)
-        b += text("875 counties: 493 ahead on cost", 40, 686, 27, INK, "b") + text("cost position of the client's plans", 40, 860, 25, INK)
+        b += lines(["Medicare", "analysis"], 38, 106, 82, 80, INK, "b") + lines(["Where a group of nonprofit health", "plans is ahead on cost: 493 of", "875 county markets (blue)."], 40, 236, 30, 38, INK)
+        b += lines(["First I had to catch an error: our", "data counted each enrollment 12 times."], 40, 692, 26, 35, INK)
     else:
-        b += text("Medicare analysis", 58, 138, 98, INK, "b") + lines(["Client work for an alliance of nonprofit health plans. Our first pass", "counted enrollment 12 times over. I traced it before we built on it."], 64, 200, 33, 43, INK)
-        b += text("one enrollment", 64, 316, 25, RED, "b") + text("eleven that were never there", 1014, 316, 25, INK, anchor="end")
-        b += text("875 county markets. The client's plans held the cost lead in 493 (blue).", 64, 526, 28, INK)
+        b += text("Medicare analysis", 58, 132, 98, INK, "b") + text("Where a group of nonprofit health plans is ahead on cost:", 64, 188, 33, INK) + text("493 of 875 county markets", 64, 232, 33, COBALT, "b")
+        b += text("First I had to catch an error: our data counted each enrollment 12 times.", 64, 582, 28, INK)
     return svg(p.W, H, bg, b, css, "Medicare analysis for ACHP")
 
 
@@ -386,11 +388,11 @@ def opspilot(m):
         if m and i > 1: continue
         b += text(QN[k], qx - rr if i < 3 else tx, floor + p.pick(36, 34), p.pick(22, 24), WHITE, anchor="start" if i < 3 else "middle")
     if m: b += text("+ 5 more", 566, floor + 34, 24, WHITE, anchor="end")
-    key = [(WHITE, f"{tot[0]:,} sure and right"), (CORAL, f"{tot[1]} sure but wrong"), (MOSS, f"{tot[2]:,} unsure, so a person decides")]
+    key = [(WHITE, f"{tot[0]:,} routed right"), (CORAL, f"{tot[1]} routed wrong"), (MOSS, f"{tot[2]:,} sent to a person")]
     for i, (c, t) in enumerate(key):
-        kx, ky = p.pick(([180, 474, 752][i], floor + 92), (104, floor + 72 + i * 34)); b += disc(kx, ky, 9, c) + text(t, kx + 20, ky + 9, p.pick(26, 25), WHITE)
-    if m: b += text("OpsPilot", 90, 108, 90, WHITE, "b") + lines(["Sorts support tickets into seven", "queues and passes the unclear", "ones to a person. 74% right on", "3,563 tickets it had never seen;", "85% on the ones it was sure of."], 92, 166, 31, 41, WHITE)
-    else: b += text("OpsPilot", 162, 132, 110, WHITE, "b") + lines(["Sorts support tickets into seven queues and passes unclear ones", "to a person. It got 74% right on 3,563 tickets it had never seen,", "and 85% right when it was sure."], 166, 192, 32, 42, WHITE)
+        kx, ky = p.pick(([180, 486, 774][i], floor + 92), (104, floor + 72 + i * 34)); b += disc(kx, ky, 9, c) + text(t, kx + 20, ky + 9, p.pick(26, 25), WHITE)
+    if m: b += text("OpsPilot", 90, 108, 90, WHITE, "b") + lines(["Sorts support tickets into seven", "queues and passes the unclear", "ones to a person. 74% right on", "3,563 tickets it had never seen;", "85% on the ones it routed."], 92, 166, 31, 41, WHITE)
+    else: b += text("OpsPilot", 162, 132, 110, WHITE, "b") + lines(["Sorts support tickets into seven queues and passes unclear ones", "to a person. It got 74% right on 3,563 tickets it had never seen,", "and 85% right on the ones it routed itself."], 166, 192, 32, 42, WHITE)
     return svg(p.W, H, bg, b, "", "OpsPilot")
 
 
@@ -507,7 +509,7 @@ def end(m):
     return svg(p.W, H, bg, b, css, "Email Shubham")
 
 
-PLATES = [hero, taset, agentdock, tacet, swm, orca, achp, opspilot, callswap, localddi, vibe, mythloom, end]
+PLATES = [hero, swm, taset, agentdock, tacet, orca, achp, opspilot, callswap, localddi, vibe, mythloom, end]
 if __name__ == "__main__":
     for f_ in os.listdir(OUT): os.remove(os.path.join(OUT, f_))
     for f in PLATES:

@@ -45,7 +45,7 @@ print(len(runs), collections.Counter(r[-1] for r in runs))
 # opspilot-ai: locked test predictions
 q = collections.defaultdict(list)
 for r in csv.DictReader(open(glob.glob(R + "/opspilot-ai/verticals/*/ml/*/jev_benchmark/outputs/modernbert_test.csv")[0])):
-    q[r["predicted_label"]].append((round(float(r["confidence"]), 3), int(r["correct"])))
+    q[r["predicted_label"]].append((float(r["confidence"]), int(r["correct"])))
 dump("tickets", {k: sorted(v, reverse=True) for k, v in q.items()})
 
 # callswap: twelve sealed tests at the 99% bar
